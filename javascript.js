@@ -13,4 +13,10 @@ function getComputerChoice(){
     
 }
 
-getComputerChoice();
+function getHumanChoice(){
+    //The user will be prompted to pick a choice, this choice will be stored in a string variable
+    let userChoice = prompt("Please pick a one: rock, paper or scissors");
+
+    //The function will return the corresponding choice
+    return userChoice;
+}
